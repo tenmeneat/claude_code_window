@@ -1,0 +1,20 @@
+{
+  "name": "sky-theme",
+  "version": "0.1.0",
+  "description": "A pixel-art lakeside backdrop for the Claude desktop chat. The sun and moon follow your clock, and the sky follows the outside temperature and weather.",
+  "license": "MIT",
+  "userConfig": {
+    "latitude": {
+      "type": "number",
+      "title": "Latitude",
+      "description": "Latitude of the place whose temperature and weather tint the sky. Default is Seoul.",
+      "default": 37.5665
+    },
+    "longitude": {
+      "type": "number",
+      "title": "Longitude",
+      "description": "Longitude of the place whose temperature and weather tint the sky. Default is Seoul.",
+      "default": 126.978
+    }
+  }
+}

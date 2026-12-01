@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-window",
+  "owner": { "name": "tenmeneat" },
+  "plugins": [
+    {
+      "name": "sky-theme",
+      "source": "./",
+      "description": "A pixel-art lakeside backdrop for the Claude desktop chat that follows your clock, the temperature and the weather."
+    }
+  ]
+}
